@@ -1,0 +1,36 @@
+.container {
+  padding: 20px;
+}
+
+.search-row {
+  display: flex;
+  gap: 0px;
+  margin-bottom: 15px;
+}
+
+.search-row input {
+  width: 250px;
+  padding: 6px;
+  border: 2px solid #aaa;
+  border-radius: 2.5px;
+}
+
+.search-row button {
+  padding: 6px 14px;
+  border: 2px solid #aaa;
+  border-radius: 2.5px;
+  cursor: pointer;
+}
+
+.results {
+  list-style: none;
+  padding-left: 30px;
+}
+
+.results li {
+    margin-bottom: 4px;
+}
+
+.dot {
+    margin-right: 12px;
+}

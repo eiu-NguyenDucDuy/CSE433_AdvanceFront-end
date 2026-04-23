@@ -1,0 +1,29 @@
+.container {
+    padding: 20px;
+}
+
+.search-box {
+    display: flex;
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 4px;
+    margin-right: 1px;
+    border: 2px solid #bbb;
+    border-radius: 4px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 4px 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.results {
+    margin-top: 10px;
+}

@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@gmail.com",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "user1",
+      "password": "user1",
+      "email": "user1@gmail.com",
+      "role": "user"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "categoryName": "Case",
+      "description": "",
+      "createdAt": "2026-01-16",
+      "createdById": "admin"
+    },
+    {
+      "id": 2,
+      "categoryName": "Monitor",
+      "description": "",
+      "createdAt": "2026-02-28",
+      "createdById": "admin"
+    },
+    {
+      "id": 3,
+      "categoryName": "Phone",
+      "description": "",
+      "createdAt": "2026-03-12",
+      "createdById": "admin"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Ghế công thái học màu trắng",
+      "thumbnail": "/assests/1.png",
+      "price": "1.500.000",
+      "summary": "Ghế công thái học",
+      "description": "",
+      "stock": 10,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "title": "Ghế công thái học màu trắng",
+      "thumbnail": "/assests/1.png",
+      "price": "1.550.000",
+      "summary": "Ghế công thái học 2",
+      "description": "",
+      "stock": 5,
+      "categoryId": 2
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

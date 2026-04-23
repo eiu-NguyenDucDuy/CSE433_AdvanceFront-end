@@ -1,0 +1,49 @@
+/* Page */
+.container {
+  padding: 20px;
+}
+
+/* Section boxes */
+.products,
+.shopping-cart {
+  border: 1px solid #aaa;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* Item box */
+.product,
+.cart {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+/* Item title */
+.item-title {
+  margin-right: 30px;
+  flex-shrink: 0;
+}
+
+/* Action buttons */
+.item-actions button {
+  margin-right: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.qty-buttons button {
+    margin-right: 0px;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 15px;
+}
+
+.shopping-cart h3 {
+    font-weight: normal;
+    margin-top: 10px;
+}
